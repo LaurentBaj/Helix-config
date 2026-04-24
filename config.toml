@@ -1,0 +1,4 @@
+theme = "poimandres_storm"
+
+[editor.lsp]
+display-messages = true

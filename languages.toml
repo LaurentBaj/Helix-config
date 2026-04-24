@@ -1,0 +1,36 @@
+# C-Sharp
+[[language]]
+name = "c-sharp"
+scope = "source.cs"
+file-types = ["cs"]
+roots = ["*.sln", "*.csproj"]
+language-servers = ["csharp-ls"]
+
+# F-Sharp
+[[language]]
+name = "fsharp"
+scope = "source.fsharp"
+file-types = ["fs", "fsi", "fsx"]
+comment-token = "//"
+indent = { tab-width = 4, unit = "    " }
+
+[[grammar]]
+name = "fsharp"
+source = { git = "https://github.com/Nsidorenco/tree-sitter-fsharp", rev = "700c8371016ec9dc68ac31c67328ef5c8b216cf5" }
+
+# JS
+[[language]]
+name = "javascript"
+scope = "source.js"
+file-types = ["js", "mjs", "cjs"]
+language-servers = ["typescript-language-server"]
+formatter = { command = "prettier", args = ["--stdin-filepath", "%{buffer_name}"] }
+auto-format = true
+
+[[language]]
+name = "typescript"
+scope = "source.ts"
+file-types = ["ts", "tsx"]
+language-servers = ["typescript-language-server"]
+formatter = { command = "prettier", args = ["--stdin-filepath", "%{buffer_name}"] }
+auto-format = true
